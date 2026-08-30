@@ -1,0 +1,99 @@
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+
+
+/*int somatorio(int N);
+
+int main() {
+    int total = somatorio(10);
+
+    printf("%d", total);
+}
+
+int somatorio(int N) {
+    int soma = 0;
+
+    for (int i = 1; i <= N; i++) {
+        soma =+ soma + i;
+    }
+
+    return soma;
+}
+*/
+
+/*int fatorial(int N);
+
+int main() {
+    int total = fatorial(6);
+
+    printf("%d", total);
+}
+
+int fatorial(int N) {
+    int mFatorial = 1;
+
+    for (int i = 1; i <= N; i++) {
+        mFatorial = mFatorial * i;
+    }
+
+    return mFatorial;
+}
+*/
+
+/*int cubos(int N);
+
+int main() {
+    int total = cubos(3);
+    printf("%d", total);
+}
+
+int cubos(int N) {
+    int somaCubos = 0;
+
+    for (int i = 1; i <= N; i++) {
+        somaCubos = somaCubos + (i*i*i);
+    }
+
+    return somaCubos;
+}
+*/
+
+/*int potencia(int k, int n);
+
+int main() {
+    int total = potencia(5,  3);
+
+    printf("%d", total);
+}
+
+int potencia(int k, int n) {
+    if (n == 0){
+        return 1;
+    }
+
+    return k * potencia(k, n - 1);
+}
+*/
+
+/*int fibonacci(int N);
+
+int main() {
+    int total = fibonacci(5);
+
+    printf("%d", total);
+}
+
+int fibonacci(int N) {
+    if (N == 0) {
+        return 0;
+    }
+
+    if (N == 1) {
+        return 1;
+    }
+
+    return fibonacci(N - 1) + fibonacci(N - 2);
+
+}
+*/
